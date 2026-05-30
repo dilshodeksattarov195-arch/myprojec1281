@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "shippingcelete",
+        "uuid": 7331163,
+        "checksum": "0o0tyj"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
